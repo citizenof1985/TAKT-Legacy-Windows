@@ -1,7 +1,5 @@
 # TAKT Legacy
 
-**English** | [Русский](README.ru.md)
-
 Portable audio player for Windows with ASIO support. Play local files and cloud tracks, tune in to internet radio, and record live broadcasts.
 
 **[Download TAKT Legacy 1.237 for Windows x64](https://github.com/citizenof1985/TAKT-Legacy-Windows/releases/download/v1.237/TAKT-Legacy-1.237-Windows-x64.zip)** · [All releases](https://github.com/citizenof1985/TAKT-Legacy-Windows/releases)
@@ -14,7 +12,7 @@ Requires Windows 10 or 11 (64-bit) and .NET Framework 4.8.
 
 1. Extract the ZIP to a folder where you can save files.
 2. Run **TAKT.exe**. No installation required.
-3. Drag music into the playlist or open the Radio tab. Press **F1** for help and the English/Russian language switch.
+3. Drag music into the playlist or open the Radio tab. Press **F1** to open Help and switch between English and Russian.
 
 TAKT saves your settings in **TAKT.xml** next to the executable. To update, close the player and replace **TAKT.exe** and the **Licenses** folder. Keep your XML file.
 
