@@ -30,6 +30,24 @@ Switch between a ten-band spectrum analyzer and analog VU meters. In Studio mode
 | Library | Folders, favorites, M3U and M3U8 playlists, CUE sheets |
 | Radio | Internet stations, favorites and stream recording |
 
+## Screenshots
+
+### Studio waveform
+
+See the whole track alongside the playback controls. Click the waveform to seek.
+
+[![Studio mode with stereo VU meters, the waveform and the playlist](images/studio-en.png)](images/studio-en.png)
+
+### Playlist, folders and equalizer
+
+Select any screenshot to view it at full size.
+
+| Playlist | Folder browser | Graphic equalizer |
+|:---:|:---:|:---:|
+| [![Album tracks with the playing track highlighted](images/playlist-en.png)](images/playlist-en.png) | [![Album folders and favorite locations](images/browser-en.png)](images/browser-en.png) | [![Ten-band graphic equalizer with adjustable gain](images/eq-en.png)](images/eq-en.png) |
+
+*The screenshots use sample track names and a test signal to demonstrate the visualizations.*
+
 ## Downloads and licenses
 
 Choose **TAKT-Legacy-1.237-Windows-x64.zip** to get the player. GitHub’s automatic “Source code” archives contain only the files for this page.
