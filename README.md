@@ -2,7 +2,7 @@
 
 Портативный аудиоплеер для Windows с поддержкой ASIO. Слушайте музыку с диска и из облака, добавляйте интернет-радиостанции и записывайте эфир.
 
-**[Скачать TAKT Legacy 1.237 для Windows x64](https://github.com/citizenof1985/TAKT-Legacy/releases/download/v1.237/TAKT-Legacy-1.237-Windows-x64.zip)** · [Все выпуски](https://github.com/citizenof1985/TAKT-Legacy/releases)
+**[Скачать TAKT Legacy 1.237 для Windows x64](https://github.com/citizenof1985/TAKT-Legacy-Windows/releases/download/v1.237/TAKT-Legacy-1.237-Windows-x64.zip)** · [Все выпуски](https://github.com/citizenof1985/TAKT-Legacy-Windows/releases)
 
 ![TAKT Legacy на стальной панели со стрелочными индикаторами](images/player.png)
 
@@ -42,4 +42,4 @@
 
 В этом репозитории публикуются готовые сборки. Для запуска скачайте **TAKT-Legacy-1.237-Windows-x64.zip**. Автоматические архивы GitHub с пометкой Source code содержат только материалы этой страницы.
 
-TAKT Legacy использует [FFmpeg](https://ffmpeg.org/) 8.1.2 по лицензии LGPL 2.1 или более поздней версии. Лицензии сторонних компонентов входят в папку Licenses. [Исходники FFmpeg и комплект для пересборки](https://github.com/citizenof1985/TAKT-Legacy/releases/download/v1.237/FFmpeg-8.1.2-relink.zip) доступны отдельно.
+TAKT Legacy использует [FFmpeg](https://ffmpeg.org/) 8.1.2 по лицензии LGPL 2.1 или более поздней версии. Лицензии сторонних компонентов входят в папку Licenses. [Исходники FFmpeg и комплект для пересборки](https://github.com/citizenof1985/TAKT-Legacy-Windows/releases/download/v1.237/FFmpeg-8.1.2-relink.zip) доступны отдельно.
