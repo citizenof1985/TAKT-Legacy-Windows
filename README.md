@@ -1,45 +1,39 @@
 # TAKT Legacy
 
-Портативный аудиоплеер для Windows с поддержкой ASIO. Слушайте музыку с диска и из облака, добавляйте интернет-радиостанции и записывайте эфир.
+**English** | [Русский](README.ru.md)
 
-**[Скачать TAKT Legacy 1.237 для Windows x64](https://github.com/citizenof1985/TAKT-Legacy-Windows/releases/download/v1.237/TAKT-Legacy-1.237-Windows-x64.zip)** · [Все выпуски](https://github.com/citizenof1985/TAKT-Legacy-Windows/releases)
+Portable audio player for Windows with ASIO support. Play local files and cloud tracks, tune in to internet radio, and record live broadcasts.
 
-![TAKT Legacy на стальной панели со стрелочными индикаторами](images/player.png)
+**[Download TAKT Legacy 1.237 for Windows x64](https://github.com/citizenof1985/TAKT-Legacy-Windows/releases/download/v1.237/TAKT-Legacy-1.237-Windows-x64.zip)** · [All releases](https://github.com/citizenof1985/TAKT-Legacy-Windows/releases)
 
-## Первый запуск
+![TAKT Legacy with a turquoise spectrum analyzer on brushed steel](images/spectrum-en.png)
 
-1. Распакуйте ZIP в папку, в которой вы можете сохранять файлы.
-2. Запустите **TAKT.exe**. Установка не требуется.
-3. Перетащите музыку в плейлист или откройте вкладку радио. Нажмите **F1**, чтобы открыть справку и выбрать русский или английский язык.
+## Getting started
 
-Настройки сохраняются в TAKT.xml рядом с плеером. При обновлении закройте плеер и замените TAKT.exe и папку Licenses, сохранив свой XML.
+Requires Windows 10 or 11 (64-bit) and .NET Framework 4.8.
 
-## Возможности
+1. Extract the ZIP to a folder where you can save files.
+2. Run **TAKT.exe**. No installation required.
+3. Drag music into the playlist or open the Radio tab. Press **F1** for help and the English/Russian language switch.
 
-| | |
+TAKT saves your settings in **TAKT.xml** next to the executable. To update, close the player and replace **TAKT.exe** and the **Licenses** folder. Keep your XML file.
+
+## Sound and playback
+
+Switch between a ten-band spectrum analyzer and analog VU meters. In Studio mode, open the panel on the right to adjust the graphic equalizer while you listen. For local tracks, you can also display the waveform and click it to jump to a specific point.
+
+![TAKT Legacy with black needles on white stereo VU meters](images/meters-en.png)
+
+| Feature | Support |
 |---|---|
-| Система | Windows 10 или 11, x64, .NET Framework 4.8 |
-| Аудиовыход | Windows (WASAPI) или ASIO при наличии драйвера устройства |
-| Форматы | MP3, FLAC, WAV, APE, AIFF, AAC, M4A, WMA, DSF и несжатый DFF с преобразованием DSD в PCM |
-| Коллекция | Папки, избранное, M3U, M3U8 и CUE |
-| Радио | Интернет-станции, избранное и запись эфира |
-| Звук | Десятиполосный эквалайзер, анализатор спектра и стрелочные индикаторы |
+| Audio output | Windows (WASAPI) or ASIO with a compatible driver |
+| Audio files | MP3, FLAC, WAV, APE, AIFF, AAC, M4A and WMA |
+| DSD | DSF and uncompressed DFF, converted to PCM |
+| Library | Folders, favorites, M3U and M3U8 playlists, CUE sheets |
+| Radio | Internet stations, favorites and stream recording |
 
-## Режим Studio
+## Downloads and licenses
 
-Откройте вторую панель у правого края плеера, чтобы видеть настройки эквалайзера рядом с управлением воспроизведением. Для локальных треков доступна звуковая волна. Щёлкните по ней, чтобы перейти к нужному фрагменту.
+Choose **TAKT-Legacy-1.237-Windows-x64.zip** to get the player. GitHub’s automatic “Source code” archives contain only the files for this page.
 
-![Звуковая волна с отметкой текущего времени](images/waveform.png)
-
-<details>
-<summary>Графический эквалайзер и список радиостанций</summary>
-
-![Десять полос эквалайзера на графитовой панели](images/equalizer.png)
-
-</details>
-
-## О выпуске
-
-В этом репозитории публикуются готовые сборки. Для запуска скачайте **TAKT-Legacy-1.237-Windows-x64.zip**. Автоматические архивы GitHub с пометкой Source code содержат только материалы этой страницы.
-
-TAKT Legacy использует [FFmpeg](https://ffmpeg.org/) 8.1.2 по лицензии LGPL 2.1 или более поздней версии. Лицензии сторонних компонентов входят в папку Licenses. [Исходники FFmpeg и комплект для пересборки](https://github.com/citizenof1985/TAKT-Legacy-Windows/releases/download/v1.237/FFmpeg-8.1.2-relink.zip) доступны отдельно.
+TAKT Legacy uses [FFmpeg](https://ffmpeg.org/) 8.1.2 under LGPL 2.1 or later. The **Licenses** folder contains third-party notices. The [FFmpeg source and relinking kit](https://github.com/citizenof1985/TAKT-Legacy-Windows/releases/download/v1.237/FFmpeg-8.1.2-relink.zip) is available separately.
